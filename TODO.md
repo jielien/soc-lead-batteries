@@ -1,0 +1,9 @@
+- [ ] implementace measure a sense
+- [ ] v README chybí blokové schéma
+- [ ] tabulky z hodnoty.xlsx do README
+- [ ] příkazy konfigurijící INA226 (alert current, ...)
+- [ ] předělat dashboard
+- [x] response přes MQTT (task already exists, task started, config error...)
+- [x] soupiska
+- [x] odstranit sim_measurement a sim příkazy
+- [x] příkazy zahajující a ukončující měřící procedury

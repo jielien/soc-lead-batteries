@@ -1,0 +1,19 @@
+#ifndef _H_ERROR
+#define _H_ERROR
+
+
+// commands
+#define ERROR_INVALID_COMMAND   1
+#define ERROR_BAD_SYNTAX        2
+
+// I2C
+#define ERROR_INA226_NOT_RESPONDING 11
+
+// measurement
+#define ERROR_MEASUREMENT_TASK_ALREADY_EXISTS 21
+#define ERROR_CURCUIT_STATES_BUFFER_FULL 22
+
+// sense
+#define ERROR_SENSE_TASK_ALREADY_EXISTS 31
+
+#endif
